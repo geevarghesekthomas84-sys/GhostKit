@@ -1,0 +1,12 @@
+# Ignore tool binaries
+tools/*
+!tools/.gitkeep
+
+# Ignore models
+models/*
+!models/.gitkeep
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
